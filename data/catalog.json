@@ -325,15 +325,15 @@
     "name": "Граненые свечи в мраморном гипсе",
     "sections": [
       "Свечи",
-      "В наличии"
+      "Наборы"
     ],
     "collections": [],
     "categories": [
       "Подсвечники"
     ],
-    "description": "Белая и розовая мраморные граненые чаши со свечой.\nЦена за одну свечу.",
-    "price": 150,
-    "availability": "available",
+    "description": "Набор может быть любым",
+    "price": 600,
+    "availability": "on_order",
     "visible": true,
     "createdAt": "2026-11-09T12:00:00.000Z",
     "images": [
