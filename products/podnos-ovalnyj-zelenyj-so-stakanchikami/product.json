@@ -1,8 +1,7 @@
 {
   "name": "Овальный поднос с двумя стаканчиками, зелёный",
   "sections": [
-    "Гипс",
-    "В наличии"
+    "Гипс"
   ],
   "collections": [],
   "categories": [
@@ -10,8 +9,8 @@
     "Подсвечники"
   ],
   "description": "Зелёно-белый овальный поднос и два стаканчика.",
-  "price": 500,
-  "availability": "available",
+  "price": 599,
+  "availability": "on_order",
   "visible": true,
   "createdAt": "2026-11-09T12:00:00.000Z",
   "imageOrder": [
